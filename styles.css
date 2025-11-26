@@ -1,0 +1,105 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #222;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.body {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+}
+
+h1, h2 {
+    color: #0b5cff;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 0;
+    border-bottom: 3px solid #0b5cff;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.3em;
+    border-left: 4px solid #0b5cff;
+    padding-left: 8px;
+}
+
+p, ul {
+    margin-bottom: 1.2em;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 0.95em;
+}
+
+th, td {
+    border: 1px solid #d1d5db;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #eef3ff;
+    color: #0b5cff;
+    font-weight: 600;
+}
+
+tr:nth-child(even) td {
+    background-color: #f9fafb;
+}
+
+a {
+    color: #0b5cff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.topnav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px;
+    background: #0b5cff;
+}
+
+.topnav a {
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.topnav a:hover,
+.topnav a.active {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+footer {
+    text-align: center;
+    font-size: 0.85em;
+    color: #555;
+    margin-top: 30px;
+}
